@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filepilot"
+version = "1.0.0"
+description = "🚀 FilePilot - Lightweight Terminal File Manager | 轻量级终端文件管理器"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "FilePilot Team", email = "filepilot@example.com"}
+]
+keywords = ["file-manager", "terminal", "tui", "cli", "file-explorer", "vim-like"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console :: Curses",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Filesystems",
+    "Topic :: System :: Shells",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.7"
+
+[project.scripts]
+filepilot = "filepilot:main"
+fp = "filepilot:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/filepilot"
+Documentation = "https://github.com/gitstq/filepilot#readme"
+Repository = "https://github.com/gitstq/filepilot"
+Issues = "https://github.com/gitstq/filepilot/issues"
+
+[tool.setuptools]
+py-modules = ["filepilot"]
